@@ -109,7 +109,11 @@
         <modelName>Canadian-Reg</modelName>
         <processorName>PrecipAccumPostProcessor</processorName>
     </postProcessedModel>
-
+	<!-- RDPS cumulative precipitation normalization -->
+	<postProcessedModel id="RDPS">
+	    <modelName>RDPS</modelName>
+	    <processorName>RDPSPrecipPostProcessor</processorName>
+	</postProcessedModel>
     <!-- Post processor definition for the LAPS model -->
     <postProcessedModel id="LAPS">
         <modelName>LAPS</modelName>
@@ -130,11 +134,6 @@
 
     <!-- Post processor definition for the GFS20 model -->
     <postProcessedModel id="GFS20">
-        <modelName>GFS229|GFS215|GFS217|GFS20-.*|GFS.*</modelName>
-        <processorName>PrecipAccumPostProcessor</processorName>
-    </postProcessedModel>
-    <!-- Post processor definition for the GFS20 model -->
-    <postProcessedModel id="GFS1p0">
         <modelName>GFS229|GFS215|GFS217|GFS20-.*|GFS.*</modelName>
         <processorName>PrecipAccumPostProcessor</processorName>
     </postProcessedModel>

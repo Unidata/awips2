@@ -24,7 +24,6 @@
         of the file. 
     -->
 <menuTemplate xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <contribute xsi:type="toolbarSubMenu" menuText="National Blend">
     <contribute xsi:type="toolbarSubMenu" menuText="Aviation">
         <contribute xsi:type="menuItem" menuText="Cloud Base" key="CC" />
         <contribute xsi:type="menuItem" menuText="Echo Tops" key="RETOP" />
@@ -125,6 +124,11 @@
         <contribute xsi:type="menuItem" menuText="1-h Prob. of a Thunderstorm" key="ThP1hr" />
     </contribute>
 
+	<contribute xsi:type="toolbarSubMenu" menuText="Severe Weather Probs">
+	    <contribute xsi:type="menuItem" menuText="24-h Total Severe Weather Probability" key="PRSVR-TOTAL" />
+	    <contribute xsi:type="menuItem" menuText="24-h Unconditional Significant Severe Weather Probability" key="PRSVR-SIG" />
+	</contribute>
+
     <contribute xsi:type="toolbarSubMenu" menuText="Oceanic">
         <contribute xsi:type="menuItem" menuText="50th Percentile Air temperature" key="T50pct" />
         <contribute xsi:type="menuItem" menuText="10th Percentile Mean Sea Level Pressure" key="PMSL10pct" />
@@ -191,5 +195,4 @@
         <contribute xsi:type="menuItem" menuText="Min Rel Humidity" key="MINRH12hr" />
         <contribute xsi:type="menuItem" menuText="Significant Wave Height" key="HTSGW" />
     </contribute>
-  </contribute>
 </menuTemplate>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<DerivedParameter abbreviation="JFWPRB-RH35-WSPD4.5"
+    name="Fire Weather Probability (RH &lt;= 35%, Wind Speed &gt;= 4.5 m/s)"
+    unit="%" />

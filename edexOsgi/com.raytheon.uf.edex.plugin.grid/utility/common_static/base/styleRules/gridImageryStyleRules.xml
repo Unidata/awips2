@@ -692,7 +692,7 @@
             </rangeLevel>
         </paramLevelMatches>
         <imageStyle>
-            <displayUnits label="F">°R</displayUnits>
+            <displayUnits label="F">degree_rankine</displayUnits>
             <range scale="LINEAR">
                 <minValue>-4</minValue>
                 <maxValue>60</maxValue>
@@ -713,7 +713,7 @@
             <parameter>DpTerranl</parameter>
         </paramLevelMatches>
         <imageStyle>
-            <displayUnits label="F">°R</displayUnits>
+            <displayUnits label="F">degree_rankine</displayUnits>
             <range scale="LINEAR">
                 <minValue>-4</minValue>
                 <maxValue>20</maxValue>
@@ -3205,7 +3205,7 @@
             <singleLevel units="SURFACE"/>
         </paramLevelMatches>
         <imageStyle>
-            <displayUnits label="F">°R</displayUnits>
+            <displayUnits label="F">degree_rankine</displayUnits>
             <defaultColormap>Grid/gridded data</defaultColormap>
         </imageStyle>
     </styleRule>
@@ -3510,32 +3510,37 @@
         in | 0.0394 | 0.0 | 0.005 | 12 |x|,c| 29 | 7 | 0.01 0.03 0.1 0.3 
         1 3 10
     -->
-    <styleRule>
-        <paramLevelMatches>
-            <parameter>TP3mean</parameter>
-            <parameter>TP3sprd</parameter>
-            <parameter>TP6mean</parameter>
-            <parameter>TP6sprd</parameter>
-            <parameter>TP12mean</parameter>
-            <parameter>TP12sprd</parameter>
-            <parameter>TP24mean</parameter>
-            <parameter>TP24sprd</parameter>
-            <parameter>SNOL12mean</parameter>
-            <parameter>SNOL12sprd</parameter>
-        </paramLevelMatches>
-        <imageStyle>
-            <!-- filterLow="true" -->
-            <displayUnits>in</displayUnits>
-            <range scale="LOG">
-                <minValue>0.005</minValue>
-                <maxValue>12</maxValue>
-            </range>
-            <defaultColormap>Grid/gridded data</defaultColormap>
-            <colorbarLabeling>
-                <values>0.01 0.03 0.1 0.3 1 3 10</values>
-            </colorbarLabeling>
-        </imageStyle>
-    </styleRule>
+	<styleRule>
+	    <paramLevelMatches>
+	        <parameter>TP1mean</parameter>
+	        <parameter>TP1pmmn</parameter>
+	        <parameter>TP1lpmm</parameter>
+	        <parameter>TP3mean</parameter>
+	        <parameter>TP3pmmn</parameter>
+	        <parameter>TP3lpmm</parameter>
+	        <parameter>TP3sprd</parameter>
+	        <parameter>TP6mean</parameter>
+	        <parameter>TP6sprd</parameter>
+	        <parameter>TP12mean</parameter>
+	        <parameter>TP12sprd</parameter>
+	        <parameter>TP24mean</parameter>
+	        <parameter>TP24sprd</parameter>
+	        <parameter>SNOL12mean</parameter>
+	        <parameter>SNOL12sprd</parameter>
+	    </paramLevelMatches>
+	    <imageStyle>
+	        <!-- filterLow="true" -->
+	        <displayUnits>in</displayUnits>
+	        <range scale="LOG">
+	            <minValue>0.005</minValue>
+	            <maxValue>12</maxValue>
+	        </range>
+	        <defaultColormap>Grid/gridded data</defaultColormap>
+	        <colorbarLabeling>
+	            <values>0.01 0.03 0.1 0.3 1 3 10</values>
+	        </colorbarLabeling>
+	    </imageStyle>
+	</styleRule>
     <!--
         XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
     -->
@@ -7108,4 +7113,41 @@
             </colorbarLabeling>
         </imageStyle>
     </styleRule>
+    <!-- NBM Joint Fire Weather Probabilities -->
+	<styleRule>
+	    <paramLevelMatches>
+	        <parameter>JFWPRB-.*</parameter>
+	        <creatingEntity>NationalBlend</creatingEntity>
+	    </paramLevelMatches>
+	    <imageStyle>
+	        <displayUnits>%</displayUnits>
+	        <range scale="LINEAR">
+	            <minValue>0</minValue>
+	            <maxValue>100</maxValue>
+	        </range>
+	        <defaultColormap>Grid/Fire Weather Probability</defaultColormap>
+	        <colorbarLabeling>
+	            <increment>10</increment>
+	        </colorbarLabeling>
+	    </imageStyle>
+	</styleRule>
+		<!-- NBM Severe Weather Probabilities -->
+	<styleRule>
+	    <paramLevelMatches>
+	        <parameter>PRSVR-TOTAL</parameter>
+	        <parameter>PRSVR-SIG</parameter>
+	        <creatingEntity>NationalBlend</creatingEntity>
+	    </paramLevelMatches>
+	    <imageStyle>
+	        <displayUnits>%</displayUnits>
+	        <range scale="LINEAR">
+	            <minValue>0</minValue>
+	            <maxValue>100</maxValue>
+	        </range>
+	        <defaultColormap>Grid/gridded data</defaultColormap>
+	        <colorbarLabeling>
+	            <values>0 2 5 10 15 30 45 60 75 100</values>
+	        </colorbarLabeling>
+    	</imageStyle>
+	</styleRule>
 </styleRuleset>

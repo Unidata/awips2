@@ -488,7 +488,7 @@ F  | 1.8 |0| 4 |    |   |..|8000F0FF| | 12 | 1 2 3 5 7 10 15 20 25 30 40 50
             </rangeLevel>
         </paramLevelMatches>
         <contourStyle>
-            <displayUnits label="F">°R</displayUnits>
+            <displayUnits label="F">degree_rankine</displayUnits>
             <contourLabeling labelSpacing="4">
                 <values>1 2 3 5 7 10 15 20 25 30 40 50</values>
             </contourLabeling>
@@ -503,7 +503,7 @@ F  | 1.8 |0| 4 |    |   |..|8000F0FF| | 0 | 1
             <parameter>DpTerranl</parameter>
         </paramLevelMatches>
         <contourStyle>
-            <displayUnits label="F">°R</displayUnits>
+            <displayUnits label="F">degree_rankine</displayUnits>
             <contourLabeling labelSpacing="4">
                 <increment>1</increment>
             </contourLabeling>
@@ -2478,7 +2478,7 @@ F  | 1.8 | | 4 |    |   |..|8000F0FF| | -15 | 0.1
             <singleLevel units="SURFACE"></singleLevel>
         </paramLevelMatches>
         <contourStyle>
-            <displayUnits label="F">°R</displayUnits>
+            <displayUnits label="F">degree_rankine</displayUnits>
             <contourLabeling numberOfContours="15" labelSpacing="4">
                 <increment>0.1</increment>
             </contourLabeling>
@@ -2491,7 +2491,7 @@ F  | 1.8 | | 4 |    |   |..|8000F0FF| | -15 | 0.1
             <singleLevel units="SURFACE"></singleLevel>
         </paramLevelMatches>
         <contourStyle>
-            <displayUnits label="F">°R</displayUnits>
+            <displayUnits label="F">degree_rankine</displayUnits>
             <contourLabeling labelSpacing="4">
                 <increment>0.1</increment>
             </contourLabeling>
@@ -2994,8 +2994,10 @@ in|.0394|.0| 4 | |f5.2|@.|8000F0FF| |13|\
         <paramLevelMatches>
             <parameter>TP1mean</parameter>
             <parameter>TP1pmmn</parameter>
+            <parameter>TP1lpmm</parameter>
             <parameter>TP3mean</parameter>
             <parameter>TP3pmmn</parameter>
+            <parameter>TP3lpmm</parameter>
             <parameter>TP3sprd</parameter>
             <parameter>TP6mean</parameter>
             <parameter>TP6sprd</parameter>
@@ -4234,6 +4236,7 @@ in | .03937 | 0 |  4 |    |   |..|8000F0FF| | 16 | \
             <creatingEntity>HiResW-ARW-AK</creatingEntity>
             <creatingEntity>HiResW-ARW-PR</creatingEntity>
             <creatingEntity>HiResW-ARW-SJU</creatingEntity>
+            <creatingEntity>HRRR</creatingEntity>
             <parameter>AV</parameter>
             <parameter>RV</parameter>
             <parameter>geoVort</parameter>
@@ -5020,4 +5023,31 @@ in | .03937 | 0 |  4 |    |   |..|8000F0FF| | 16 | \
             </contourLabeling>
         </contourStyle>
     </styleRule>
+    <!-- NBM Joint Fire Weather Probabilities -->
+	<styleRule>
+	    <paramLevelMatches>
+	        <parameter>JFWPRB-.*</parameter>
+	        <creatingEntity>NationalBlend</creatingEntity>
+	    </paramLevelMatches>
+	    <contourStyle>
+	        <displayUnits>%</displayUnits>
+	        <contourLabeling labelSpacing="4">
+	            <values>1 5 10 20 30 40 50 60 70 80 90 100</values>
+	        </contourLabeling>
+	    </contourStyle>
+	</styleRule>
+	<!-- NBM Severe Weather Probabilities -->
+	<styleRule>
+	    <paramLevelMatches>
+	        <parameter>PRSVR-TOTAL</parameter>
+	        <parameter>PRSVR-SIG</parameter>
+	        <creatingEntity>NationalBlend</creatingEntity>
+	    </paramLevelMatches>
+	    <contourStyle>
+	        <displayUnits>%</displayUnits>
+	        <contourLabeling labelSpacing="4">
+	            <values>1 2 5 10 15 30 45 60 75 90</values>
+	        </contourLabeling>
+	    </contourStyle>
+	</styleRule>
 </styleRuleset>
