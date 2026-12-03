@@ -58,6 +58,9 @@
 # Aug 02, 2021  8520     njensen     Switch from matplotlib.mlab.griddata to scipy.interpolate.griddata
 # Aug 19, 2026           tiffanym    Add in logic for rotated lat lon grid coverage
 # Nov 12, 2026           tiffanym    Updated GRIB2 decoding to support files larger than 2 GB
+# Nov 25, 2026           tiffanym    Use GRIB2 Section 2 metadata to distinguish NBM joint fire weather probabilities by threshold
+# Dec  1, 2026             tiffanym    Add support for local probability-matched mean (LPMM)ensemble products to distinguish them from ensemble mean
+# Dec  2, 2026           tiffanym    Distinguish NBM severe weather probabilities using WMO headers.
 
 import grib2
 import numpy
@@ -183,11 +186,30 @@ class GribDecoder():
         gribDictList = []
         gribFile = open(self.fileName, "rb")
         fd = None
+        wmoHeader = None
     
         try:
             # Verify that Python can retrieve the file descriptor
             fd = gribFile.fileno()
-    
+            # Extract the WMO header immediately preceding the GRIB message.
+            offset = int(self.startPosition)
+            if offset > 0:
+                headerStart = max(0, offset - 128)
+                gribFile.seek(headerStart)
+                header = gribFile.read(offset - headerStart)
+                marker = gribFile.read(4)
+
+                if marker == b'GRIB':
+                    match = re.search(
+                        rb'(?:^|\r\r\n)([A-Z]{4}[0-9]{2}) '
+                        rb'([A-Z]{4}) [0-9]{6}'
+                        rb'(?: [A-Z]{3})?\r\r\n$',
+                        header
+                    )
+                    if match:
+                        wmoHeader = (match.group(1) + b' ' + match.group(2)).decode('ascii')
+
+                gribFile.seek(0)
             # This structure is a list of dicts for each field.
             gribDictList = grib2.decode(
                 gribFile, self.startPosition, self.messageLength
@@ -208,7 +230,7 @@ class GribDecoder():
             gribFile.close()
     
         for gribDict in gribDictList:
-            record = self._getData(gribDict)
+            record = self._getData(gribDict, wmoHeader)
             if record is not None:
                 records.append(record)
     
@@ -221,7 +243,7 @@ class GribDecoder():
     # @return: Decoded GridRecord object
     # @rtype: GridRecord
     ##
-    def _getData(self, gribDict):
+    def _getData(self, gribDict, wmoHeader=None):
         self._decodeIdSection(gribDict)
         self._decodeGdsSection(gribDict)
         self._decodePdsSection(gribDict)
@@ -350,6 +372,67 @@ class GribDecoder():
         else:
             parameterAbbreviation = newAbbr
         parameterAbbreviation = parameterAbbreviation.replace('_', '-')
+
+        # Distinguish NBM joint fire weather probabilities using
+        # the thresholds encoded in GRIB2 Section 2.
+        if modelName == "NationalBlend" and parameterAbbreviation == "JFWPRB":
+            local = gribDict.get('local')
+
+            if local is not None and len(local) > 1 and local[0] == 2:
+                localText = bytes(int(v) for v in local[1:])
+                localText = localText.split(b'\x00', 1)[0].decode(
+                    'ascii', errors='replace'
+                )
+
+                match = re.fullmatch(
+                    r'RH_le_(\d+(?:\.\d+)?)_(WSPD|GUST)_ge_(\d+(?:\.\d+)?)',
+                    localText
+                )
+
+                if match:
+                    rh, windType, windSpeed = match.groups()
+
+                    parameterAbbreviation = (
+                        "JFWPRB-RH" + rh + "-" + windType + windSpeed
+                    )
+
+                    windName = "Wind Speed" if windType == "WSPD" else "Wind Gust"
+
+                    gribDict['parameterName'] = (
+                        "Fire Weather Probability (RH <= " + rh
+                        + "%, " + windName + " >= " + windSpeed + " m/s)"
+                    )
+
+                    gribDict['parameterUnit'] = "%"
+
+                    self.log.debug(
+                        "NBM Section 2: %s -> %s",
+                        localText, parameterAbbreviation
+                    )
+                else:
+                    self.log.warning(
+                        "Unrecognized NBM JFWPRB Section 2: %s",
+                        localText
+                    )
+
+        # Distinguish NBM total and significant severe weather probabilities
+        # using the WMO header, since their GRIB2 metadata is identical.
+        if (modelName == "NationalBlend"
+                and parameterAbbreviation in ("PRSVR0.0%24hr", "PRSVR0.0%2524hr")):
+            if wmoHeader and re.fullmatch(r'YR[A-Z]{2}[0-9]{2} KWEO', wmoHeader):
+                parameterAbbreviation = "PRSVR-TOTAL"
+                gribDict['parameterName'] = "24-hr Total Severe Weather Probability"
+                gribDict['parameterUnit'] = "%"
+            elif wmoHeader and re.fullmatch(r'YS[A-Z]{2}[0-9]{2} KWEO', wmoHeader):
+                parameterAbbreviation = "PRSVR-SIG"
+                gribDict['parameterName'] = (
+                    "24-hr Unconditional Significant Severe Weather Probability"
+                )
+                gribDict['parameterUnit'] = "%"
+            else:
+                self.log.warning("Unable to distinguish NBM PRSVR product: WMO=%s", wmoHeader)
+
+            self.log.info("NBM PRSVR: %s -> %s", wmoHeader, parameterAbbreviation)
 
         # check sub gridding
         spatialCache = GribSpatialCache.getInstance()
@@ -578,6 +661,8 @@ class GribDecoder():
 
                 if ((derivedForecast == 1 or derivedForecast == 0) and processType == 193):
                     parameterAbbreviation= parameterAbbreviation+"pmmn"
+                elif ((derivedForecast == 1 or derivedForecast == 0) and processType == 200):
+                    parameterAbbreviation = parameterAbbreviation + "lpmm"
                 elif (derivedForecast == 1 or derivedForecast == 0):
                     parameterAbbreviation = parameterAbbreviation + "mean"
                 elif (derivedForecast == 2 or derivedForecast == 3 or derivedForecast == 4):

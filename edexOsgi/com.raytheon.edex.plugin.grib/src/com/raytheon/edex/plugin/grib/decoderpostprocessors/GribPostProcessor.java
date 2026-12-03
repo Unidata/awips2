@@ -77,6 +77,7 @@ import com.raytheon.uf.common.status.UFStatus;
  * Apr 15, 2016  5182     tjensen     Changed processorMap population to be done
  *                                       during processing instead of up front.
  * Sep 01, 2022           srcarter  Remove region localization level
+ * Dec 02, 2026           tiffanym  Deduplicate postprocessed grid records by data URI
  * 
  * </pre>
  * 
@@ -215,6 +216,7 @@ public class GribPostProcessor {
         List<DecoderPostProcessor> processors;
         GridRecord[] recordResults;
         Set<GridRecord> newGrids = new HashSet<>();
+        Set<String> generatedURIs = new HashSet<>();
         GridRecord record;
 
         for (String uri : dataURIs) {
@@ -239,7 +241,11 @@ public class GribPostProcessor {
                     if (recordResults != null) {
                         for (GridRecord rec : recordResults) {
                             if (!uri.equals(rec.getDataURI())) {
-                                newGrids.add(rec);
+                                // Only persist one generated record per data URI within
+                                // this post processing batch.
+                                if (generatedURIs.add(rec.getDataURI())) {
+                                    newGrids.add(rec);
+                                }
                             } else {
                                 statusHandler
                                         .warn(uri

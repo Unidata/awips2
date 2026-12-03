@@ -41,6 +41,7 @@
                 <value>com.raytheon.edex.plugin.grib.decoderpostprocessors.TemperatureCorrectionPostProcessor</value>
                 <value>com.raytheon.edex.plugin.grib.decoderpostprocessors.precipitation.PrecipAccumPostProcessor</value>
                 <value>com.raytheon.edex.plugin.grib.decoderpostprocessors.RRFSPrecipPostProcessor</value>
+                <value>com.raytheon.edex.plugin.grib.decoderpostprocessors.RDPSPrecipPostProcessor</value>
             </list>
         </property>
     </bean>

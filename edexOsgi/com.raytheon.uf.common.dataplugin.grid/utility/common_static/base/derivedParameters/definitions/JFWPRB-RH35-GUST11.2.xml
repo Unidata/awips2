@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<DerivedParameter abbreviation="JFWPRB-RH35-GUST11.2"
+    name="Fire Weather Probability (RH &lt;= 35%, Wind Gust &gt;= 11.2 m/s)"
+    unit="%" />
