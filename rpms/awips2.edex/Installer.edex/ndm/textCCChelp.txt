@@ -1,5 +1,5 @@
 # THIS IS THE BASE textCCChelp.txt FILE
-# FILE UPDATED 05/20/2026
+# FILE UPDATED 11/09/2026
 # FOR CHANGES TO THIS FILE PLEASE CONTACT
 # xiaobiao.fan@noaa.gov
 0   Bulletin No. 0
@@ -177,6 +177,7 @@
 1KM K-Harlowton, MT
 1KN K-Donnybrook 2, ND
 1KW K-6 Miles South of Dix, NE
+1L8 K-General Dick Stout Fld AP, Hurricane, UT
 1LM K-Judith Gap, MT
 1LN K-Bowbells, ND
 1LW K-21.9 Miles North of Stoneham, CO
@@ -269,7 +270,6 @@
 2R8 K-Port Aransas, TX
 2R9 K-Kenedy Rgnl AP, Kenedy, TX
 2V0 K-Craig, CO
-2V5 K-Wray Muni AP, Wray, CO
 2V6 K-Yuma Muni AP, Yuma, CO
 2W6 K-St Mary's Cnty Rgnl AP, Leonardtown, MD
 2WX K-Buffalo, SD
@@ -325,6 +325,7 @@
 3KK K-Kankakee AP, Kankakee, IL
 3L4 K-Little Pecan Is AP, Grand Chenier, LA
 3LF K-Litchfield Muni AP, Litchfield, IL
+3M7 K-Lafayette Muni AP, Lafayette, TN
 3N8 K-Mahnomen Cnty AP, Mahnomen, MN
 3R0 K-Beeville Muni AP, Beeville, TX
 3R5 K-New Braunfels Muni AP, New Braunfels, TX
@@ -537,6 +538,7 @@
 9L2 K-Edwards Air Force Auxiliary North Base, Edwards, CA
 9MN K-St Marys Hosp Helipad, Rochester, MN
 9R9 Block 245 SAWRS, Offshr Vermilion Area
+9S2 K-Scobey AP, Scobey, MT
 9S5 K-Three Forks AP, Three Forks, MT
 9S9 K-Lexington AP, Lexington, OR
 9V9 K-Chamberlain Muni AP, Chamberlain, SD
@@ -1461,6 +1463,7 @@ E23 K-Taos, NM
 E28 K-White Sands Space Harbor, NM
 E29 K-Sonora Muni AP, Sonora, TX
 E33 K-Chama, NM
+E35 K-Fabens AP, Fabens, TX
 E38 K-Casparis Muni AP, Alpine, TX
 E41 K-Reagan Cnty AP, Big Lake, TX
 E42 K-Major Samuel B Cornelius Fld AP, Spearman, TX
@@ -1548,6 +1551,7 @@ ENS El Nino/Southern Oscillation Discussion
 ENV K-Wendover AP, Wendover, UT
 ENW K-Kenosha Rgnl AP, Kenosha, WI
 ENX K-Albany, NY WSR-88D
+EOD K-Sabre Army Airfield, Fort Campbell, TN
 EOE K-Newberry Cnty AP, Newberry, SC
 EOK K-Keokuk Muni AP, Keokuk, IA
 EOP K-Pike Cnty AP, Waverly, OH
@@ -2053,6 +2057,7 @@ HSF P-Bradshaw AAF, Camp Pohakuloa, HI
 HSG K-Hot Springs Cnty AP, Thermopolis, WY
 HSI K-Hastings Muni AP, Hastings, NE
 HSP K-Ingalls Fld AP, Hot Springs, VA
+HSR K-Hot Springs Muni AP, Hot Springs, SD (AWOS)
 HSS K-Hot Springs, NC
 HST K-Homestead AFB, Homestead, FL
 HSV K-Huntsville Intl AP/Carl T Jones Fld, Huntsville, AL
@@ -2105,6 +2110,7 @@ I68 K-Warren Cnty AP/John Lane Fld, Lebanon, OH
 I69 K-Clermont Cnty AP, Batavia, OH
 I74 K-Grimes Fld AP, Urbana, OH
 I75 K-Osceola Muni AP, Osceola, IA
+I93 K-Breckinridge Cnty AP, Hardinsburg, KY
 IA  Iowa
 IAB K-Mc Connell AFB, Wichita, KS
 IAC Arctic
@@ -2515,6 +2521,7 @@ JYR K-York Muni AP, York, NE
 JZI K-Charleston Exec AP, Charleston, SC
 JZP K-Pickens Cnty AP, Jasper, GA
 K20 K-Burwell, NE
+K24 K-Russell Cnty AP, Jamestown, KY
 K27 K-Fort Madison Muni AP, Fort Madison, IA
 K59 K-Amelia Earhart AP, Atchison, KS
 K61 K-Moritz Memo AP, Beloit, KS
@@ -2631,6 +2638,7 @@ LIH P-Lihue AP, Lihue, HI
 LIK Licking River
 LIO Ice Outlook
 LIT K-Bill and Hillary Clinton Natl AP/Adams Fld, Little Rock, AR
+LIU K-Littlefield Muni AP, Littlefield, TX (AWOS)
 LIX WFO New Orleans/Baton Rouge, LA WSR-88D
 LIZ K-Loring Intl AP, Limestone, ME
 LJF K-Litchfield Muni AP, Litchfield, MN
@@ -2644,6 +2652,7 @@ LKV K-Lake Cnty AP, Lakeview, OR
 LLJ K-Challis AP, Challis, ID
 LLN K-Levelland Muni AP, Levelland, TX
 LLQ K-Monticello Muni AP/Ellis Fld, Monticello, AR
+LLR K-Little River AP, Little River, CA
 LLS Low Level Sounding
 LM  Lake Michigan
 LMK WFO Louisville, KY
@@ -2664,7 +2673,7 @@ LNR K-Tri Cnty Rgnl AP, Lone Rock, WI
 LNS K-Lancaster AP, Lancaster, PA
 LNX K-North Platte, NE WSR-88D
 LNY P-Lanai AP, Lanai City, HI
-LO  Lake Ontario
+LO  Lake America
 LOG Pilot Briefing Log
 LOL K-Derby Fld AP, Lovelock, NV
 LOM K-Wings Fld AP, Philadelphia, PA; Lower Ohio and Mississippi Rivers
@@ -2677,6 +2686,7 @@ LOZ K-London/Corbin Magee AP, London, KY
 LPC K-Lompoc AP, Lompoc, CA (AWOS); T-Vigie, St Lucia, LC
 LPL T-Hewanorra Intl AP, LC
 LPR K-Lorain Cnty Rgnl AP, Elyria/Lorain, OH
+LQR K-Larned/Pawnee Cnty AP, Larned, KS
 LQK K-Pickens Cnty AP, Pickens, SC
 LRD K-Laredo Intl AP, Laredo, TX
 LRF K-Little Rock AFB, Jacksonville, AR
@@ -3395,7 +3405,7 @@ PAT K-Pathfinder Hill, WY
 PBF K-Pinebluff Rgnl AP/Grider Fld, Pine Bluff, AR
 PBG K-Plattsburgh Intl AP, Plattsburgh, NY
 PBH K-Price Cnty AP, Phillips, WI
-PBI P-Palm Beach Intl AP, West Palm Beach, FL
+DJT K-President Donald J Trump Intl AP, West Palm Beach, FL
 PBP Pacific Region HQs, Honolulu, HI
 PBS K-Portage Bay, WA
 PBX K-Pike Cnty AP/Hatcher Fld, Pikeville, KY
@@ -3470,7 +3480,7 @@ PNS K-Pensacola Intl AP, Pensacola, FL
 PNT K-Pontiac Muni AP, Pontiac, IL
 PO  Pend Oreille River
 PO1 K-Poplar Muni AP, Poplar, MT
-POB K-Pope AFB, Fayetteville, NC
+POB K-Pope AAF, Fayetteville, NC
 POC K-Brackett Fld AP, La Verne, CA
 POE K-MaksAAF, Fort Polk, LA WSR-88D RPG
 POF K-Poplar Bluff Rgnl Business AP, Poplar Bluff, MO
@@ -3693,6 +3703,7 @@ RWI K-Rocky Mount/Wilson Rgnl AP, Rocky Mount, NC
 RWL K-Rawlins Muni AP/Harvey Fld, Rawlins, WY
 RWV K-Caldwell Muni AP, Caldwell, TX
 RXE K-Rexburg-Madison Cnty AP, Rexburg, ID
+RYA K-Wray Muni AP, Wray, CO
 RYM K-Ray S Miller Army Airfield, Camp Riley, MN
 RYN K-Ryan Fld AP, Tucson, AZ
 RYT K-Fountain Dale, PA

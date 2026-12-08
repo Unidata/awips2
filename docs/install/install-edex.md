@@ -8,9 +8,9 @@ EDEX is the **E**nvironmental **D**ata **Ex**change system that represents the b
 
 ## Latest Version
 
-- **23.4.1-1**
+- **23.4.3-1**
 
-[**View release notes**](https://www.unidata.ucar.edu/blogs/news/tags/awips-release)
+[**View release notes**](https://www.unidata.ucar.edu/news/nsf-unidata-awips-23.4.3-1-release)
 
 ---
 
@@ -42,10 +42,10 @@ The first 3 steps should all be run as **root**
 
 ### 1. Install EDEX
 
-Download and run the installer: [**awips_install.sh** <i class="fa fa-download"></i>](https://downloads.unidata.ucar.edu/awips2/current/linux/awips_install.sh)
+Download and run the installer: [**awips_install.sh** <i class="fa fa-download"></i>](https://downloads.unidata.ucar.edu/awips2/23.4.3/linux/awips_install.sh)
 
 ```
-wget https://downloads.unidata.ucar.edu/awips2/current/linux/awips_install.sh
+wget https://downloads.unidata.ucar.edu/awips2/23.4.3/linux/awips_install.sh
 chmod 755 awips_install.sh
 sudo ./awips_install.sh --edex
 ```
