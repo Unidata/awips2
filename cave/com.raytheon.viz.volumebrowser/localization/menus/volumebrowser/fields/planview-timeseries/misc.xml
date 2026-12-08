@@ -60,6 +60,10 @@
         <contribute xsi:type="subinclude"
             fileName="menus/volumebrowser/fields/planview-timeseries/sfc2d/NBM.xml" />
     </contribute>
+    <contribute xsi:type="toolbarSubMenu" menuText="NBM Fire Weather Probability">
+    <contribute xsi:type="subinclude"
+        fileName="menus/volumebrowser/fields/planview-timeseries/sfc2d/NBMFireWeather.xml" />
+</contribute>
     <contribute xsi:type="toolbarSubMenu" menuText="pSurge Plus Tide">
         <contribute xsi:type="subinclude"
             fileName="menus/volumebrowser/fields/planview-timeseries/sfc2d/pSurgePlusTide.xml" />

@@ -18,17 +18,7 @@
         further_licensing_information.
     -->
 <vbSourceList>
-    <vbSource key="HiResW-ARW-AK" category="Volume" />
-    <vbSource key="HiResW-ARW-GU" category="Volume" />
-    <vbSource key="HiResW-ARW-HI" category="Volume" />
-    <vbSource key="HiResW-ARW-SJU" category="Volume" />
-    <vbSource key="HiResW-FV3" category="Volume" />
-    <vbSource key="HiResW-FV3-AK" category="Volume" />
-    <vbSource key="HiResW-FV3-GU" category="Volume" />
-    <vbSource key="HiResW-FV3-HI" category="Volume" />
-    <vbSource key="HiResW-FV3-SJU" category="Volume" />
-    <vbSource key="CMC" category="Volume" />
-    <vbSource key="AIGFS" category="Volume" />
+	<vbSource key="AIGFS" category="Volume" />
     <vbSource key="GFS" category="Volume" />
     <vbSource key="GFS0p5" category="Volume" />
     <vbSource key="GFS1p0" category="Volume" />
@@ -39,19 +29,12 @@
     <vbSource key="ENSEMBLE" category="Volume" views="PLANVIEW TIMESERIES" />
     <vbSource key="HRRR" category="Volume" />
     <vbSource key="HRRRX" category="Volume" />
-    <vbSource key="HREF-AK" category="Volume" />
-    <vbSource key="HREF-HI" category="Volume" />
-    <vbSource key="HREF-SJU" category="Volume" />
-    <vbSource key="HREF-US" category="Volume" />
     <vbSource key="AK-NAM11" category="Volume" />
-    <vbSource key="NAM5" category="Volume" />
-    <vbSource key="NAM12" category="Volume" />
-    <vbSource key="NAM20" category="Volume" />
-    <vbSource key="NAM40" category="Volume" />
     <vbSource key="NamDNG" category="Volume" />
     <vbSource key="NAVGEM" category="Volume" />
     <vbSource key="NDFD" category="Volume" />
     <vbSource key="NationalBlend" category="Volume" />
+    <vbSource key="RDPS" name="Canadian RDPS" category="Volume" />
     <vbSource key="RRFS-NA" category="Volume" />
     <vbSource key="RRFS-CONUS" category="Volume" />
     <vbSource key="RRFS-AK" category="Volume" />
@@ -79,8 +62,6 @@
     <vbSource key="WaveWatch-ENP" category="Volume" />
     <vbSource key="WaveWatch-AK" category="Volume" />
     <vbSource key="GEFS" name="GEFS" category="Ensemble" views="PLANVIEW TIMESERIES" />
-    <vbSource key="SREF212" name="SREF" category="Ensemble" views="PLANVIEW TIMESERIES" />
-    <vbSource key="HREF-US" name="HREF" category="Ensemble" views="PLANVIEW TIMESERIES"/>
     <vbSource key="AIGEFS" name="AI-GEFS" category="Ensemble" views="PLANVIEW TIMESERIES"/>
     <vbSource key="HGEFS" name="H-GEFS" category="Ensemble" views="PLANVIEW TIMESERIES"/>
     

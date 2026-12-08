@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<menuTemplate xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 10%, Wind &gt;= 30 mph"
+        key="JFWPRB-RH10-WSPD13.4" indentText="false" />
+
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 15%, Wind &gt;= 15 mph"
+        key="JFWPRB-RH15-WSPD6.7" indentText="false" />
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 15%, Wind &gt;= 20 mph"
+        key="JFWPRB-RH15-WSPD8.9" indentText="false" />
+
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 20%, Wind &gt;= 15 mph"
+        key="JFWPRB-RH20-WSPD6.7" indentText="false" />
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 20%, Wind &gt;= 20 mph"
+        key="JFWPRB-RH20-WSPD8.9" indentText="false" />
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 20%, Wind &gt;= 30 mph"
+        key="JFWPRB-RH20-WSPD13.4" indentText="false" />
+
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 25%, Wind &gt;= 10 mph"
+        key="JFWPRB-RH25-WSPD4.5" indentText="false" />
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 25%, Wind &gt;= 15 mph"
+        key="JFWPRB-RH25-WSPD6.7" indentText="false" />
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 25%, Wind &gt;= 20 mph"
+        key="JFWPRB-RH25-WSPD8.9" indentText="false" />
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 25%, Gust &gt;= 30 mph"
+        key="JFWPRB-RH25-GUST13.4" indentText="false" />
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 25%, Gust &gt;= 55 mph"
+        key="JFWPRB-RH25-GUST24.6" indentText="false" />
+
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 30%, Wind &gt;= 15 mph"
+        key="JFWPRB-RH30-WSPD6.7" indentText="false" />
+
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 35%, Wind &gt;= 10 mph"
+        key="JFWPRB-RH35-WSPD4.5" indentText="false" />
+    <contribute xsi:type="menuItem"
+        menuText="RH &lt;= 35%, Gust &gt;= 25 mph"
+        key="JFWPRB-RH35-GUST11.2" indentText="false" />
+
+</menuTemplate>

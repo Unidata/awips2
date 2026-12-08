@@ -37,6 +37,10 @@
         key="TP1pmmn" indentText="false" />
     <contribute xsi:type="menuItem" menuText="3hr Prob-Matched Mean Precip"
         key="TP3pmmn" indentText="false" />
+    <contribute xsi:type="menuItem" menuText="1hr Local Prob-Matched Mean Precip"
+	    key="TP1lpmm" indentText="false" />
+	<contribute xsi:type="menuItem" menuText="3hr Local Prob-Matched Mean Precip"
+	    key="TP3lpmm" indentText="false" />
     
     <contribute xsi:type="menuItem" menuText="Prob 1hr Precip &gt; 0.01 in"
         key="tp1c1" indentText="false" />

@@ -965,4 +965,15 @@ GFSLAMPGrid::CigProb3k::Prob of Ceiling  < 3000 ft
 GFSLAMPGrid::VisProb1p0::Prob of Vis < 1 mile
 GFSLAMPGrid::VisProb3p0::Prob of Vis < 3 mile
 GFSLAMPGrid::VisProb5p0::Prob of Vis < 5 mile
+// REFS
+REFS::TP1lpmm::1-hr Total Precip Local Prob-matched mean
+REFS::TP3lpmm::3-hr Total Precip Local Prob-matched mean
 
+REFS-AK::TP1lpmm::1-hr Total Precip Local Prob-matched mean
+REFS-AK::TP3lpmm::3-hr Total Precip Local Prob-matched mean
+
+REFS-HI::TP1lpmm::1-hr Total Precip Local Prob-matched mean
+REFS-HI::TP3lpmm::3-hr Total Precip Local Prob-matched mean
+
+REFS-PR::TP1lpmm::1-hr Total Precip Local Prob-matched mean
+REFS-PR::TP3lpmm::3-hr Total Precip Local Prob-matched mean

@@ -1,0 +1,14 @@
+DON'T EDIT the following files:
+- pqact.conf.priority
+- pqact.main
+
+Only edit these files:
+- pqact.textplus
+- pqact.goesr
+- pqact.radar
+- pqact.mrms
+- pqact.grids
+
+To update the main and priority:
+perl merge_pqacts.pl main
+perl merge_pqacts.pl all

@@ -814,6 +814,8 @@ TPmean_3600-0 TP1mean
 
 TPpmmn_3600-0 TP1pmmn
 TPpmmn_10800-0 TP3pmmn
+TPlpmm_3600-0 TP1lpmm
+TPlpmm_10800-0 TP3lpmm
 WEASDmean_3600-0 WEASD1hrmean
 WEASDmean_10800-0 WEASD3hrmean
 
