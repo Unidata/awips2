@@ -1,7 +1,7 @@
 # This is the main file for model BUFR sounding ingest.  This will be clipped to the
 # regional scale for most sites to produce the file modelBufrStationInfo.txt
 #
-# FILE UPDATED 11/09/2026
+# FILE UPDATED 12/14/2026
 # FOR CHANGES TO THIS FILE PLEASE CONTACT
 # xiaobiao.fan@noaa.gov
 #
@@ -1159,7 +1159,7 @@
 0000724516    |KLBL | 37.040 |-100.970   | 879 |  LIBERAL                 KS   |US|12
 0000724517    |KGBD | 38.340 | -98.860   | 575 |  GREAT BEND              KS   |US|12
 0000724518    |KHYS | 38.850 | -99.270   | 609 |  HAYS_MUNI(AWOS)         KS   |US|12
-0000724520    |KP28 | 37.270 | -98.550   | 468 |  MEDICINE LODGE          KS   |US|12
+0000724520    |KP28 | 37.300 | -98.580   | 468 |  MEDICINE LODGE          KS   |US|12
 0000724555    |KMHK | 39.130 | -96.670   | 322 |  MANHATTAN_MUNI          KS   |US|10
 0000724556    |KEMP | 38.330 | -96.190   | 368 |  EMPORIA                 KS   |US|10
 0000724560    |KTOP | 39.070 | -95.620   | 270 |  TOPEKA/BILLARD_MUNI     KS   |US|12
