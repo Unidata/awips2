@@ -7,19 +7,19 @@ CAVE is the **C**ommon **A**WIPS **V**isualization **E**nvironment is a desktop 
 ## CAVE Installers
 Below are the current installers for each operating system. For more information on each OS, click on the link in the left column.
 
-**Version: 23.4.3-1**
+**Version: 23.4.3-2**
 
 | Operating System | Download |
 |-----------------|-------------|
 | [Linux](#linux) 64-bit Installer | [awips_install.sh](https://downloads.unidata.ucar.edu/awips2/23.4.3/linux/awips_install.sh) |
-| [Windows](#method-1-direct-windows-install) 64-bit Installer | [awips-cave.msi](https://downloads.unidata.ucar.edu/awips2/23.4.3/windows/awips-cave-23.4.3-1.msi) |
-| [Mac](#macos) Silicon Installer | [awips-cave-arm64](https://downloads.unidata.ucar.edu/awips2/23.4.3/mac/awips-cave-23.4.3-1-arm64.dmg) |
-| [Mac](#macos) Intel Installer |  [awips-cave-x86_64.dmg](https://downloads.unidata.ucar.edu/awips2/23.4.3/mac/awips-cave-23.4.3-1-x86_64.dmg) |
-| [Virtual Machine](#method-2-virtual-machine-running-rocky8) Installer | [Rocky8-NSFUnidata-CAVE-23.4.3-1.tgz](https://downloads.unidata.ucar.edu/awips2/23.4.3/windows/Rocky8-NSFUnidata-CAVE-23.4.3-1.tgz) |
+| [Windows](#method-1-direct-windows-install) 64-bit Installer | [awips-cave.msi](https://downloads.unidata.ucar.edu/awips2/23.4.3/windows/awips-cave-23.4.3-2.msi) |
+| [Mac](#macos) Silicon Installer | [awips-cave-arm64.dmg](https://downloads.unidata.ucar.edu/awips2/23.4.3/mac/awips-cave-23.4.3-2-arm64.dmg) |
+| [Mac](#macos) Intel Installer |  [awips-cave-x86_64.dmg](https://downloads.unidata.ucar.edu/awips2/23.4.3/mac/awips-cave-23.4.3-2-x86_64.dmg) |
+| [Virtual Machine](#method-2-virtual-machine-running-rocky8) Installer | [NSF-Unidata-CAVE-23.4.3-2.tgz](https://downloads.unidata.ucar.edu/awips2/23.4.3/windows/NSF-Unidata-CAVE-23.4.3-2.tgz) |
 
-[**View release notes**](https://www.unidata.ucar.edu/news/nsf-unidata-awips-23.4.3-1-release)
+[**View release notes**](https://www.unidata.ucar.edu/news/nsf-unidata-awips-23.4.3-2-release)
 
-!!! note "Version 23.4.3-* of CAVE is compatible with Version 23.4.1-\* EDEX and vice versa.
+!!! note "Version 23.4.3-* of CAVE is compatible with Version 23.4.1-\* EDEX and vice versa."
 
 ---
 
@@ -51,7 +51,7 @@ If you come across issues/bugs/missing functionality, we encourage you to <a hre
 
 ## Linux <i class="fa fa-linux"></i> 
 
-**Latest Version: 23.4.3-1**
+**Latest Version: 23.4.3-2**
 
 ### System Requirements
 
@@ -81,7 +81,7 @@ Additionally users can choose to run a [virtual machine (VM)](#method-2-virtual-
 
 ## Windows <i class="fa fa-windows"></i> 
 
-**Latest Version: 23.4.3-1**
+**Latest Version: 23.4.3-2**
 
 For Windows, we offer two installation options: a [**Direct Windows Installation**](#method-1-direct-windows-install), or a  [**Linux Virtual Machine**](#method-2-virtual-machine-running-rocky8).
 
@@ -91,7 +91,7 @@ We offer CAVE installers at both the user-level (no administrative permissions n
 
 #### Download and Installation Instructions
 
-1. Download and install: [**awips-cave.msi** <i class="fa fa-download"></i>](https://downloads.unidata.ucar.edu/awips2/23.4.3/windows/awips-cave-23.4.3-1.msi)
+1. Download and install: [**awips-cave.msi** <i class="fa fa-download"></i>](https://downloads.unidata.ucar.edu/awips2/23.4.3/windows/awips-cave-23.4.3-2.msi)
 
 Note: If you are having issues with Windows blocking your installation, follow [these](../appendix/common-problems.md#windows-install-error) instructions.
 
@@ -130,9 +130,9 @@ This virtual machine can be installed on Windows or Linux.
 
 #### Download and Installation Instructions
 
-1. Download the zipped tar file containing the virtual machine: [**Rocky8-NSFUnidata-CAVE-23.4.3-1** <i class="fa fa-download"></i>](https://downloads.unidata.ucar.edu/awips2/23.4.3/windows/Rocky8-NSFUnidata-CAVE-23.4.3-1.tgz)
+1. Download the zipped tar file containing the virtual machine: [**NSF-Unidata-CAVE-23.4.3-2** <i class="fa fa-download"></i>](https://downloads.unidata.ucar.edu/awips2/23.4.3/windows/NSF-Unidata-CAVE-23.4.3-2.tgz)
 2. Untar the file
-3. Open VMWare Workstation and go to **File...** > **Open** and locate the folder that was created from the downloaded untarred file.  Select the file called **Rocky8-NSFUnidata-CAVE-23.4.3-1.vmx"**.
+3. Open VMWare Workstation and go to **File...** > **Open** and locate the folder that was created from the downloaded untarred file.  Select the file called **NSF-Unidata-CAVE-23.4.3-2.vmx"**.
 4. This will open a new tab in VMWare Workstation, click "Power on this virtual machine".  If it asks if it's been moved or copied, select **"I Copied It"**.
 5. There will be a user on the Linux machine named "awips" and the password is "awips" with sudo access
 
@@ -159,7 +159,7 @@ If you already have CAVE installed you can either:
 
 ## macOS <i class="fa fa-apple"></i> 
 
-**Latest Version: 23.4.3-1**
+**Latest Version: 23.4.3-2**
 
 ### System Requirements
 
@@ -169,8 +169,8 @@ If you already have CAVE installed you can either:
 ### Download and Installation Instructions
 
 1. Download and install CAVE for your processor:
-     - [awips-cave-arm64.dmg](https://downloads.unidata.ucar.edu/awips2/23.4.3/mac/awips-cave-23.4.3-1-arm64.dmg) (silicon)
-     - [awips-cave-x86_64.dmg](https://downloads.unidata.ucar.edu/awips2/23.4.3/mac/awips-cave-23.4.3-1-x86_64.dmg) (intel)
+     - [awips-cave-arm64.dmg](https://downloads.unidata.ucar.edu/awips2/23.4.3/mac/awips-cave-23.4.3-2-arm64.dmg) (silicon)
+     - [awips-cave-x86_64.dmg](https://downloads.unidata.ucar.edu/awips2/23.4.3/mac/awips-cave-23.4.3-2-x86_64.dmg) (intel)
 
 2. Double click on the downloaded dmg and a window will open 
 
