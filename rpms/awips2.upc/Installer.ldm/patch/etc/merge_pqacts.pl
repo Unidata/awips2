@@ -16,6 +16,10 @@ elsif ($ARGV[0] eq "main") {
     @files = qw(textplus mrms grids);
     $output = "pqact.main";
 }
+elsif ($ARGV[0] eq "tam") {
+    @files=qw(textplus goesr mrms);
+    $output = "pqact.main-tam";
+}
 else {
     die "Invalid argument '$ARGV[0]'. Use either all or main.\n"
       . "Example: perl merge_pqacts.pl all\n";

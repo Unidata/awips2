@@ -1,6 +1,7 @@
 DON'T EDIT the following files:
 - pqact.conf.priority
 - pqact.main
+- pqact.main-tam
 
 Only edit these files:
 - pqact.textplus
@@ -12,3 +13,4 @@ Only edit these files:
 To update the main and priority:
 perl merge_pqacts.pl main
 perl merge_pqacts.pl all
+perl merge_pqacts.pl tam
