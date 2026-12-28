@@ -60,7 +60,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>wsc1</short_name>
     <long_name>prob sfc wspd &gt; 25 kt (SCA)</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -73,7 +73,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>capec4</short_name>
     <long_name>prob CAPE &gt; 3000 J/kg</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbCAPEc4</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -87,7 +87,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp24c8</short_name>
     <long_name>prob 3hr pcp &gt; 2.00 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -100,7 +100,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>crainc1</short_name>
     <long_name>prob cat rain &gt;=1</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbCRAIN</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -144,7 +144,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp6c8</short_name>
     <long_name>prob 6hr pcp &gt; 2.00 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -195,7 +195,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>capec3</short_name>
     <long_name>prob CAPE &gt; 2000 J/kg</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbCAPEc3</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -209,7 +209,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>csnowc1</short_name>
     <long_name>prob cat snow &gt;=1</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbCSNOW</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -287,7 +287,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>plixc2</short_name>
     <long_name>prob LI &lt; -2</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbLIc2</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -316,7 +316,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp3c5</short_name>
     <long_name>prob 3hr pcp &gt; 0.50 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -396,11 +396,14 @@
     <long_name>Topography</long_name>
     <units>meters</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp6c3</short_name>
     <long_name>prob 6hr pcp &gt; 0.10 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -413,7 +416,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp24c6</short_name>
     <long_name>prob 3hr pcp &gt; 1.00 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -441,7 +444,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp6c6</short_name>
     <long_name>prob 6hr pcp &gt; 1.00 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -469,7 +472,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp6c2</short_name>
     <long_name>prob 6hr pcp &gt; 0.05 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -497,7 +500,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp3c7</short_name>
     <long_name>prob 3hr pcp &gt; 1.50 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -510,7 +513,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp3c6</short_name>
     <long_name>prob 3hr pcp &gt; 1.00 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -544,7 +547,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp3c3</short_name>
     <long_name>prob 3hr pcp &gt; 0.10 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -557,7 +560,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp3c2</short_name>
     <long_name>prob 3hr pcp &gt; 0.05 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -570,7 +573,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp3c1</short_name>
     <long_name>prob 3hr pcp &gt; 0.01 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -613,7 +616,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp6c1</short_name>
     <long_name>prob 6hr pcp &gt; 0.01 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -626,7 +629,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp6c7</short_name>
     <long_name>prob 6hr pcp &gt; 1.50 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -639,7 +642,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp6c4</short_name>
     <long_name>prob 6hr pcp &gt; 0.25 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -652,7 +655,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp3c8</short_name>
     <long_name>prob 3hr pcp &gt; 2.00 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -686,11 +689,14 @@
     <long_name>Coriolis parameter</long_name>
     <units>/s</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>wsc2</short_name>
     <long_name>prob sfc wspd &gt; 34 kt (GALE)</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -705,11 +711,14 @@
     <long_name>Grid spacing</long_name>
     <units>meters</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp24c4</short_name>
     <long_name>prob 3hr pcp &gt; 0.25 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -722,7 +731,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp24c5</short_name>
     <long_name>prob 3hr pcp &gt; 0.50 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -735,7 +744,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>cicepc1</short_name>
     <long_name>prob cat icep &gt;=1</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbCICEP</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -749,7 +758,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp24c7</short_name>
     <long_name>prob 3hr pcp &gt; 1.50 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -783,7 +792,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>cfrzrc1</short_name>
     <long_name>prob cat frzr &gt;=1</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbCFRZR</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -797,7 +806,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp24c3</short_name>
     <long_name>prob 3hr pcp &gt; 0.10 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -810,7 +819,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp12c2</short_name>
     <long_name>prob 12hr pcp &gt; 0.05 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -823,7 +832,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp12c8</short_name>
     <long_name>prob 12hr pcp &gt; 2.00 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -836,7 +845,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp24c1</short_name>
     <long_name>prob 3hr pcp &gt; 0.01 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -849,7 +858,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp24c2</short_name>
     <long_name>prob 3hr pcp &gt; 0.05 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -862,7 +871,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp6c5</short_name>
     <long_name>prob 6hr pcp &gt; 0.50 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -875,7 +884,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp12c3</short_name>
     <long_name>prob 12hr pcp &gt; 0.10 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -888,7 +897,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp12c1</short_name>
     <long_name>prob 12hr pcp &gt; 0.01 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -901,7 +910,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp12c6</short_name>
     <long_name>prob 12hr pcp &gt; 1.00 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -914,7 +923,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp12c7</short_name>
     <long_name>prob 12hr pcp &gt; 1.50 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -927,7 +936,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp12c4</short_name>
     <long_name>prob 12hr pcp &gt; 0.25 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -940,7 +949,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp12c5</short_name>
     <long_name>prob 12hr pcp &gt; 0.50 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -953,7 +962,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>capec2</short_name>
     <long_name>prob CAPE &gt; 1000 J/kg</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbCAPEc2</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -967,7 +976,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>tp3c4</short_name>
     <long_name>prob 3hr pcp &gt; 0.25 in</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>
@@ -980,7 +989,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>capec1</short_name>
     <long_name>prob CAPE &gt; 500 J/kg</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbCAPEc1</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -1013,7 +1022,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>plixc4</short_name>
     <long_name>prob LI &lt; -6</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbLIc4</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -1027,7 +1036,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>plixc5</short_name>
     <long_name>prob LI &lt; -8</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbLIc5</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -1041,7 +1050,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>plixc1</short_name>
     <long_name>prob LI &lt; 0</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbLIc1</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -1055,7 +1064,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>plixc3</short_name>
     <long_name>prob LI &lt; -4</long_name>
-    <units>percent</units>
+    <units>%</units>
     <uiname>ProbLIc3</uiname>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
@@ -1146,7 +1155,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>wsc3</short_name>
     <long_name>prob sfc wspd &gt; 48 kt</long_name>
-    <units>percent</units>
+    <units>%</units>
     <valid_range>0.0</valid_range>
     <valid_range>100.0</valid_range>
     <fillValue>9.99999993382e+36</fillValue>

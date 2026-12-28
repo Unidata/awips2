@@ -79,6 +79,9 @@
     <long_name>Grid spacing</long_name>
     <units>meters</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>wderranl</short_name>
@@ -160,6 +163,9 @@
     <long_name>Coriolis parameter</long_name>
     <units>/s</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>wd</short_name>
@@ -226,6 +232,9 @@
     <long_name>Topography</long_name>
     <units>meters</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>uw</short_name>
