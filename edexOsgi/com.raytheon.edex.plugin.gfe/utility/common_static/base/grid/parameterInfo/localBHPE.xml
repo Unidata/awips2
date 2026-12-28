@@ -35,7 +35,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>pr</short_name>
     <long_name>Precip Rate</long_name>
-    <units>mm/hr</units>
+    <units>mm/h</units>
     <udunits>millimeters per hour</udunits>
     <uiname>PrecipRate</uiname>
     <valid_range>0.0</valid_range>

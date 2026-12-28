@@ -244,6 +244,9 @@
         <units>meters </units>
         <fillValue>-999999.0</fillValue>
         <n3D>0</n3D>
+        <levels>
+            <level>Dflt</level>
+        </levels>
     </gridParameterInfo>
     <gridParameterInfo xsi:type="parameterInfo" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
         <short_name>staticTopo</short_name>
@@ -251,12 +254,18 @@
         <units>meters </units>
         <fillValue>-999999.0</fillValue>
         <n3D>0</n3D>
+        <levels>
+            <level>Dflt</level>
+        </levels>
     </gridParameterInfo>
     <gridParameterInfo xsi:type="parameterInfo" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
         <short_name>staticCoriolis</short_name>
         <long_name>Coriolis parameter </long_name>
-        <units>/second </units>
+        <units>s^-1 </units>
         <fillValue>-999999.0</fillValue>
         <n3D>0</n3D>
+        <levels>
+            <level>Dflt</level>
+        </levels>
     </gridParameterInfo>
 </gridParamInfo>

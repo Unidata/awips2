@@ -350,18 +350,27 @@
     <long_name>Coriolis parameter</long_name>
     <units>/s</units>
     <fillValue>-999999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xsi:type="parameterInfo">
     <short_name>staticSpacing</short_name>
     <long_name>Grid spacing</long_name>
     <units>m</units>
     <fillValue>-999999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xsi:type="parameterInfo">
     <short_name>staticTopo</short_name>
     <long_name>Topography</long_name>
     <units>m</units>
     <fillValue>-999999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xsi:type="parameterInfo">
     <short_name>tccmean</short_name>

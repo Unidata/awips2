@@ -183,6 +183,9 @@
     <units>m</units>
     <fillValue>-999999.0</fillValue>
     <n3D>0</n3D>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xsi:type="parameterInfo">
     <short_name>tp</short_name>
@@ -435,6 +438,9 @@
     <long_name>Topography</long_name>
     <units>m</units>
     <fillValue>-999999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xsi:type="parameterInfo">
     <short_name>wgs</short_name>
@@ -564,6 +570,9 @@
     <long_name>Coriolis parameter</long_name>
     <units>s^-1</units>
     <fillValue>-999999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xsi:type="parameterInfo">
     <short_name>gh</short_name>

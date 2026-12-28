@@ -91,7 +91,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>heli</short_name>
     <long_name>helicity</long_name>
-    <units>m2/s2</units>
+    <units>m^2/s^2</units>
     <udunits>meter2/second2</udunits>
     <uiname>hel</uiname>
     <valid_range>0.0</valid_range>
@@ -158,7 +158,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>cw</short_name>
     <long_name>cloud liquid water</long_name>
-    <units>grams/meter**3</units>
+    <units>g/m^3</units>
     <udunits>kilogram/meters3</udunits>
     <uiname>CldH20</uiname>
     <valid_range>0.0</valid_range>
@@ -195,6 +195,9 @@
     <long_name>Coriolis parameter</long_name>
     <units>/s</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>ctyp</short_name>
@@ -264,7 +267,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>hyc</short_name>
     <long_name>hydrometeor concentration</long_name>
-    <units>grams/meter**3</units>
+    <units>g/m^3</units>
     <udunits>kilogram/meters3</udunits>
     <uiname>HmConc</uiname>
     <valid_range>0.0</valid_range>
@@ -428,7 +431,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>cice</short_name>
     <long_name>cloud ice</long_name>
-    <units>grams/meter**3</units>
+    <units>g/m^3</units>
     <udunits>kilogram/meters3</udunits>
     <uiname>CldIce</uiname>
     <valid_range>0.0</valid_range>
@@ -465,6 +468,9 @@
     <long_name>Grid spacing</long_name>
     <units>meters</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>stot</short_name>
@@ -666,7 +672,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>mcon</short_name>
     <long_name>moisture convergence</long_name>
-    <units>grams/meters**3</units>
+    <units>g/m^3</units>
     <udunits>kilogram/meters3</udunits>
     <uiname>moistConv</uiname>
     <valid_range>-0.00999999977648</valid_range>
@@ -683,6 +689,9 @@
     <long_name>Topography</long_name>
     <units>meters</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>cc</short_name>
@@ -951,7 +960,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>ilw</short_name>
     <long_name>integrated liquid water</long_name>
-    <units>grams/meter**3</units>
+    <units>g/m^3</units>
     <udunits>kilogram/meters3</udunits>
     <uiname>IntLiqH20</uiname>
     <valid_range>0.0</valid_range>

@@ -143,18 +143,27 @@
     <long_name>Grid spacing</long_name>
     <units>meters</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>staticTopo</short_name>
     <long_name>Topography</long_name>
     <units>meters</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>staticCoriolis</short_name>
     <long_name>Coriolis parameter</long_name>
     <units>/s</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>ppffg</short_name>
@@ -895,7 +904,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP5pct6hr</short_name>
     <long_name>5th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP5pct6hr</uiname>
     <valid_range>0.0</valid_range>
@@ -911,7 +920,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP10pct6hr</short_name>
     <long_name>10th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP10pct6hr</uiname>
     <valid_range>0.0</valid_range>
@@ -927,7 +936,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP25pct6hr</short_name>
     <long_name>25th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP25pct6hr</uiname>
     <valid_range>0.0</valid_range>
@@ -943,7 +952,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP50pct6hr</short_name>
     <long_name>50th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP50pct6hr</uiname>
     <valid_range>0.0</valid_range>
@@ -959,7 +968,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP75pct6hr</short_name>
     <long_name>75th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP75pct6hr</uiname>
     <valid_range>0.0</valid_range>
@@ -975,7 +984,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP90pct6hr</short_name>
     <long_name>90th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP90pct6hr</uiname>
     <valid_range>0.0</valid_range>
@@ -991,7 +1000,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP95pct6hr</short_name>
     <long_name>95th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP95pct6hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1007,7 +1016,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP5pct12hr</short_name>
     <long_name>5th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP5pct12hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1023,7 +1032,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP10pct12hr</short_name>
     <long_name>10th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP10pct12hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1039,7 +1048,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP25pct12hr</short_name>
     <long_name>25th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP25pct12hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1055,7 +1064,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP50pct12hr</short_name>
     <long_name>50th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP50pct12hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1071,7 +1080,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP75pct12hr</short_name>
     <long_name>75th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP75pct12hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1087,7 +1096,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP90pct12hr</short_name>
     <long_name>90th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP90pct12hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1103,7 +1112,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP95pct12hr</short_name>
     <long_name>95th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP95pct12hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1119,7 +1128,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP5pct24hr</short_name>
     <long_name>5th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP5pct24hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1135,7 +1144,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP10pct24hr</short_name>
     <long_name>10th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP10pct24hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1151,7 +1160,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP25pct24hr</short_name>
     <long_name>25th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP25pct24hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1167,7 +1176,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP50pct24hr</short_name>
     <long_name>50th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP50pct24hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1183,7 +1192,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP75pct24hr</short_name>
     <long_name>75th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP75pct24hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1199,7 +1208,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP90pct24hr</short_name>
     <long_name>90th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP90pct24hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1215,7 +1224,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP95pct24hr</short_name>
     <long_name>95th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP95pct24hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1231,7 +1240,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP5pct72hr</short_name>
     <long_name>5th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP5pct72hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1247,7 +1256,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP10pct72hr</short_name>
     <long_name>10th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP10pct72hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1263,7 +1272,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP25pct72hr</short_name>
     <long_name>25th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP25pct72hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1279,7 +1288,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP50pct72hr</short_name>
     <long_name>50th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP50pct72hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1295,7 +1304,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP75pct72hr</short_name>
     <long_name>75th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP75pct72hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1311,7 +1320,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP90pct72hr</short_name>
     <long_name>90th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP90pct72hr</uiname>
     <valid_range>0.0</valid_range>
@@ -1327,7 +1336,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>TP95pct72hr</short_name>
     <long_name>95th percentile Total Precipitation</long_name>
-    <units>millimeter</units>
+    <units>mm</units>
     <udunits>mm</udunits>
     <uiname>TP95pct72hr</uiname>
     <valid_range>0.0</valid_range>

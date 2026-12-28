@@ -82,7 +82,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>heli</short_name>
     <long_name>helicity sigma</long_name>
-    <units>m/s2</units>
+    <units>m^2/s^2</units>
     <udunits>meter/second2</udunits>
     <uiname>hel</uiname>
     <valid_range>0.0</valid_range>
@@ -129,6 +129,9 @@
     <long_name>Coriolis parameter</long_name>
     <units>/s</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>mxt</short_name>
@@ -246,6 +249,9 @@
     <long_name>Grid spacing</long_name>
     <units>meters</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>cpofp</short_name>
@@ -301,7 +307,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>wd</short_name>
     <long_name>Wind Direction</long_name>
-    <units>degreeTrue</units>
+    <units>deg</units>
     <udunits>degree_True</udunits>
     <uiname>windDir</uiname>
     <valid_range>0.0</valid_range>
@@ -348,6 +354,9 @@
     <long_name>Topography</long_name>
     <units>meters</units>
     <fillValue>-99999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>cp</short_name>

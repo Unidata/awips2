@@ -93,6 +93,9 @@
     <long_name>Grid spacing</long_name>
     <units>meters</units>
     <fillValue>-999999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>perpw</short_name>
@@ -114,11 +117,14 @@
     <long_name>Coriolis parameter</long_name>
     <units>/s</units>
     <fillValue>-999999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>dirsw</short_name>
     <long_name>secondary wave direction</long_name>
-    <units>degree true</units>
+    <units>deg</units>
     <udunits>degree_True</udunits>
     <uiname>secondryWaveDir</uiname>
     <valid_range>0.0</valid_range>
@@ -133,7 +139,7 @@
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>wvdir</short_name>
     <long_name>direction of wind waves (from which)</long_name>
-    <units>degree true</units>
+    <units>deg</units>
     <udunits>degree_True</udunits>
     <uiname>dirWindWaves</uiname>
     <valid_range>0.0</valid_range>
@@ -165,11 +171,14 @@
     <long_name>Topography</long_name>
     <units>meters</units>
     <fillValue>-999999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="parameterInfo">
     <short_name>dirpw</short_name>
     <long_name>primary wave direction</long_name>
-    <units>degree true</units>
+    <units>deg</units>
     <udunits>degree_True</udunits>
     <uiname>primaryWaveDir</uiname>
     <valid_range>0.0</valid_range>

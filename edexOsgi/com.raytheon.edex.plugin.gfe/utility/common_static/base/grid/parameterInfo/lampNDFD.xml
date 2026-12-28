@@ -360,7 +360,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
     <short_name>cigc3</short_name>                                                                                            
     <long_name>prob cig &lt; 3000 feet</long_name>                                                                            
-    <units>percent</units>                                                                                                    
+    <units>%</units>                                                                                                    
     <uiname>ProbCigc3</uiname>                                                                                                
     <valid_range>0.0</valid_range>                                                                                            
     <valid_range>100.0</valid_range>                                                                                          
@@ -376,7 +376,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">                                
     <short_name>cigc2</short_name>                                                                                            
     <long_name>prob cig &lt; 1000 feet</long_name>                                                                            
-    <units>percent</units>                                                                                                    
+    <units>%</units>                                                                                                    
     <uiname>ProbCigc2</uiname>                                                                                                
     <valid_range>0.0</valid_range>                                                                                            
     <valid_range>100.0</valid_range>                                                                                          
@@ -392,7 +392,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">                                
     <short_name>cigc1</short_name>                                                                                            
     <long_name>prob cig &lt; 500 feet</long_name>                                                                             
-    <units>percent</units>                                                                                                    
+    <units>%</units>                                                                                                    
     <uiname>ProbCigc1</uiname>                                                                                                
     <valid_range>0.0</valid_range>                                                                                            
     <valid_range>100.0</valid_range>                                                                                          
@@ -408,7 +408,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">                                
     <short_name>visc23</short_name>                                                                                           
     <long_name>prob vis &lt; 5 miles</long_name>                                                                              
-    <units>percent</units>                                                                                                    
+    <units>%</units>                                                                                                    
     <uiname>ProbVisc23</uiname>                                                                                               
     <valid_range>0.0</valid_range>                                                                                            
     <valid_range>100.0</valid_range>                                                                                          
@@ -424,7 +424,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">                                
     <short_name>visc2</short_name>                                                                                            
     <long_name>prob vis &lt; 3 miles</long_name>                                                                              
-    <units>percent</units>                                                                                                    
+    <units>%</units>                                                                                                    
     <uiname>ProbVisc2</uiname>                                                                                                
     <valid_range>0.0</valid_range>                                                                                            
     <valid_range>100.0</valid_range>                                                                                          
@@ -440,7 +440,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">                                
     <short_name>visc1</short_name>                                                                                            
     <long_name>prob vis &lt; 1 mile</long_name>                                                                               
-    <units>percent</units>                                                                                                    
+    <units>%</units>                                                                                                    
     <uiname>ProbVisc1</uiname>                                                                                                
     <valid_range>0.0</valid_range>                                                                                            
     <valid_range>100.0</valid_range>                                                                                          
@@ -518,6 +518,9 @@
     <long_name>Coriolis parameter</long_name>
     <units>/s</units>
     <fillValue>-999999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo
     xsi:type="parameterInfo"
@@ -526,6 +529,9 @@
     <long_name>Grid spacing</long_name>
     <units>m</units>
     <fillValue>-999999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
   <gridParameterInfo
     xsi:type="parameterInfo"
@@ -534,5 +540,8 @@
     <long_name>Topography</long_name>
     <units>meters</units>
     <fillValue>-999999.0</fillValue>
+      <levels>
+          <level>Dflt</level>
+      </levels>
   </gridParameterInfo>
 </gridParamInfo>
